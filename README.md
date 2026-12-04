@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-StickSEO provides a free SEO checker and AI visibility tool that audits any website, delivering a score out of 100, site audit, page speed analysis, backlink overview, and AI‑generated fix files. Users can retrieve detailed reports via the OpenAPI endpoint, and the service also offers an MCP streaming API for real‑time data. The platform emphasizes privacy, supports bulk checks, and includes a downloadable PDF report.
+StickSEO provides a free website SEO checker and AI visibility platform that evaluates any domain, delivering a score out of 100 with detailed explanations. It audits site elements such as titles, descriptions, headings, robots.txt, sitemaps, structured data, page speed, and security records. The service also offers AI visibility insights, keyword research, backlink tools, and a connector for AI applications via an MCP server. Users can generate reports, track positions, compare competitors, and receive weekly updates, all without requiring an API key.
 
-**Areas:** Company · SEO · AI · SiteAudit · Analytics
+**Areas:** SEO · AI · Analytics · Marketing · Website
 
 ## StickSEO on APIs.io
 
@@ -117,11 +117,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 42.5** — developing · rubric 0.30.0 · scored 2026-12-04
+**Kin Score 41.6** — developing · rubric 0.30.0 · scored 2026-12-04
 
 | Facet | Score |
 |---|---|
-| Discoverability | 71.7 |
+| Discoverability | 63.3 |
 | Contract quality | 46.0 |
 | Contract governance | 65.5 |
 | Operational transparency | 0.0 |
